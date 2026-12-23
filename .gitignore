@@ -1,0 +1,8 @@
+# Local
+.claude/
+docs/
+graphify-out/
+*.zip
+__pycache__/
+.DS_Store
+desktop.ini
